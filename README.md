@@ -359,4 +359,3 @@ PGC-EXPT-6-CUDA_Memory_Optimization_Manual/
     └── exp6.cu
 ```
 
-The figures and screenshots are embedded in the setup and results sections above. Keep their relative paths and filenames unchanged so they display when the README is viewed from the project root.
